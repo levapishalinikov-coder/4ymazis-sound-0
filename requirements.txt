@@ -1,0 +1,6 @@
+PySide6>=6.6
+numpy>=1.26
+sounddevice>=0.4.6
+soundfile>=0.12
+scipy>=1.11
+keyboard>=0.13.5
